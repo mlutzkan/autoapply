@@ -1,0 +1,21 @@
+# Copy this file to config/profile.yaml and edit it.
+# This is used as context for job matching and cover letter generation,
+# and as the contact info filled into application forms.
+
+fullName: "Your Name"
+email: "you@example.com"
+phone: "+359 00 000 0000"
+linkedinProfileUrl: ""
+
+# Path to your CV file, used as an attachment in applications.
+cvPath: "./cv/cv.pdf"
+
+# A plain-text/markdown version of your CV, used as context for the LLM
+# when scoring job fit and writing cover letters (keep this in sync with
+# cvPath manually - it is not auto-extracted from the PDF).
+cvTextPath: "./cv/cv.md"
+
+# Short professional summary, also given to the LLM as context.
+summary: |
+  Replace this with 3-5 sentences about your background, key skills, and
+  what kind of role you're looking for.

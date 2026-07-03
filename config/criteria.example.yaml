@@ -1,0 +1,43 @@
+# Copy this file to config/criteria.yaml and edit it.
+# This is what the agent uses to decide which jobs are worth applying to.
+
+roles:
+  - "Software Engineer"
+  - "Backend Developer"
+  - "Node.js Developer"
+
+locations:
+  - "Sofia"
+  - "Remote"
+
+remoteOnly: false
+
+seniority:
+  - "Mid"
+  - "Senior"
+
+keywordsInclude:
+  - "TypeScript"
+  - "Node.js"
+  - "React"
+
+keywordsExclude:
+  - "PHP"
+  - "WordPress"
+
+excludeCompanies: []
+
+salaryMinBGN: null
+
+# Jobs scoring below this (0-100, judged by Claude against your profile) are
+# skipped entirely and never enter the review queue.
+minMatchScore: 70
+
+# Safety cap: apply will never submit more than this many applications in a
+# single run, regardless of how many are approved.
+maxApplicationsPerRun: 10
+
+sites:
+  linkedin: true
+  jobsbg: true
+  devbg: true

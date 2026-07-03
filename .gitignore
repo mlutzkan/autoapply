@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+data/
+cv/
+config/criteria.yaml
+config/profile.yaml
+*.log
